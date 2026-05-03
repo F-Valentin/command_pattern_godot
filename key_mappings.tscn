@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://dibog1d887ykg"]
+
+[ext_resource type="Script" uid="uid://rma7s8cwh6yk" path="res://key_mappings.gd" id="1_4joyx"]
+
+[node name="KeyMappings" type="Node" unique_id=1938413949]
+script = ExtResource("1_4joyx")
+metadata/_custom_type_script = "uid://rma7s8cwh6yk"

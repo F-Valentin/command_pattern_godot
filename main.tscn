@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://cwq0b52hnsta7"]
+
+[ext_resource type="PackedScene" uid="uid://dibog1d887ykg" path="res://key_mappings.tscn" id="1_ig7tw"]
+
+[node name="Main" type="Node2D" unique_id=125141660]
+
+[node name="KeyMappings" parent="." unique_id=1938413949 instance=ExtResource("1_ig7tw")]
